@@ -131,6 +131,19 @@ tinyexp-run-with-redis -- accelerate launch --num_processes 8 \
 ```
 
 
+# 6. Citation
+
+If you find this work helpful, please consider citing:
+
+```bibtex
+@inproceedings{Li2026DuoFlow,
+  author    = {Li, Zeming and Zhang, Xiangyu and Tan, Ping and Shum, Heung-Yeung},
+  title     = {DuoFlow: JVP-Free Finite-Difference Mean Flows for One-Step Image Generation},
+  booktitle = {European Conference on Computer Vision (ECCV)},
+  year      = {2026}
+}
+```
+
 # 7. Acknowledgments
 
 We would like to thank the following projects: [MeanFlow](https://github.com/zhuyu-cs/MeanFlow), [JaxMeanFlow](https://github.com/Gsunshine/meanflow) for providing helpful codebase. 
