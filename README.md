@@ -1,5 +1,7 @@
 # DuoFlow: JVP-Free Finite-Difference Mean Flows for One-Step Image Generation
 
+**[Hugging Face checkpoints](https://huggingface.co/zengarden/DuoFlow)** · [Generate an image](huggingface/README.md#generate-your-first-image) · [ECCV 2026](https://eccv.ecva.net/virtual/2026/poster/4139) · [Paper (PDF)](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4636.pdf) · [Evaluation](#evaluation) · [Training](#training)
+
 Implementation of **DuoFlow**, an ECCV 2026 method that removes the expensive
 Jacobian-vector product (JVP) from MeanFlow training. DuoFlow uses a stochastic
 signed finite-difference estimator, same-state joint velocity estimation, and
@@ -41,6 +43,9 @@ curl -L https://raw.githubusercontent.com/zhuyu-cs/MeanFlow/main/fid_stats/adm_i
 ```
 
 ## Evaluation
+
+To generate a single image without FID statistics, use the [Hugging Face sampling example](https://huggingface.co/zengarden/DuoFlow#generate-your-first-image).
+For a full FID run, the commands below download the matching [EMA weights](https://huggingface.co/zengarden/DuoFlow/tree/main) automatically.
 
 If FID evaluation raises a NumPy dtype error, open
 `.venv/lib/python3.10/site-packages/torch_fidelity/metric_fid.py` and add these
